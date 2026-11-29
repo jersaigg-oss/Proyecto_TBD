@@ -4,6 +4,7 @@
  */
 package Conexion;
 
+import Modelo.Item;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
