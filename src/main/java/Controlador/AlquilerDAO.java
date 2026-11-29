@@ -111,6 +111,14 @@ public class AlquilerDAO {
         }
     }
     
+    private void cambiarEstadoCopia(Connection con, int idCopia, String estado) throws SQLException {
+        try (PreparedStatement ps = con.prepareStatement(
+                "UPDATE Copia_Pelicula SET estado = ? WHERE idPelicula = ?")) {
+            ps.setString(1, estado);
+            ps.setInt(2, idCopia);
+            ps.executeUpdate();
+        }
+    }
     
     
     
